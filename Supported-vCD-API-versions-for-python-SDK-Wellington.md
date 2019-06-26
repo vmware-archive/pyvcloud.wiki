@@ -1,1 +1,0 @@
-Supported vCD API versions for pyvcloud SDK wellington are 29.0, 30.0, 31.0 and 32.0.
